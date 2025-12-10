@@ -1,0 +1,6 @@
+● crypto-bot.service - Crypto price tweet bot (user)
+     Loaded: loaded (/home/onyeka/.config/systemd/user/crypto-bot.service; enabled; vendor preset: enabled)
+     Active: activating (auto-restart) since Wed 2025-12-10 15:00:19 SAST; 6s ago
+    Process: 6818 ExecStart=/home/onyeka/crypto-bot/run_bot.sh (code=exited, status=0/SUCCESS)
+   Main PID: 6818 (code=exited, status=0/SUCCESS)
+        CPU: 348ms

@@ -1,0 +1,519 @@
+[2025-12-08 20:48:44] Tweeting:
+Crypto prices (USD) — 2025-12-08 18:48 UTC
+BTC: $90,347.00 📉 -1.24%
+ETH: $3,120.30 📉 -0.52%
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[2025-12-08 20:48:44] Error: 'Client' object has no attribute 'upload_media'
+[2025-12-08 20:48:44] Sleeping for 10 minutes...
+
+[2025-12-08 20:55:06] Tweeting:
+Crypto prices (USD) — 2025-12-08 18:55 UTC
+BTC: $90,109.00 📉 -1.50%
+ETH: $3,109.99 📉 -0.72%
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[2025-12-08 20:55:06] Error: 'Client' object has no attribute 'media_upload'
+[2025-12-08 20:55:06] Sleeping for 10 minutes...
+
+[2025-12-08 20:58:32] Tweeting:
+Crypto prices (USD) — 2025-12-08 18:58 UTC
+BTC: $89,858.00 📉 -1.68%
+ETH: $3,097.82 📉 -1.02%
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[2025-12-08 20:58:33] Error: 403 Forbidden
+453 - You currently have access to a subset of X API V2 endpoints and limited v1.1 endpoints (e.g. media post, oauth) only. If you need access to this endpoint, you may need a different access level. You can learn more here: https://developer.x.com/en/portal/product
+[2025-12-08 20:58:33] Sleeping for 10 minutes...
+
+[2025-12-08 21:06:46] Tweeting:
+Crypto prices (USD) — 2025-12-08 19:06 UTC
+BTC: $90,048.00 📉 -1.47%
+ETH: $3,103.33 📉 -0.84%
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+Missing X/Twitter credentials in environment variables.
+[ERROR] Missing Twitter credentials in environment variables.
+Loading environment variables...
+[ERROR] Missing Twitter credentials in environment variables.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 09:50 UTC
+BTC: $92,791.00 📈 2.88%
+ETH: $3,330.79 📈 7.20%
+BNB: $892.56 📈 0.74%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 09:55 UTC
+BTC: $92,804.00 📈 2.89%
+ETH: $3,337.01 📈 7.40%
+BNB: $892.95 📈 0.79%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:00 UTC
+BTC: $92,923.00 📈 3.05%
+ETH: $3,343.86 📈 7.61%
+BNB: $892.68 📈 0.79%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:05 UTC
+BTC: $93,016.00 📈 3.19%
+ETH: $3,357.21 📈 8.11%
+BNB: $894.19 📈 0.96%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:10 UTC
+BTC: $93,017.00 📈 3.18%
+ETH: $3,357.45 📈 8.08%
+BNB: $893.83 📈 0.93%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:15 UTC
+BTC: $92,951.00 📈 3.06%
+ETH: $3,345.15 📈 7.68%
+BNB: $892.74 📈 0.72%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:20 UTC
+BTC: $92,898.00 📈 3.02%
+ETH: $3,339.53 📈 7.42%
+BNB: $892.08 📈 0.72%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:25 UTC
+BTC: $92,750.00 📈 2.84%
+ETH: $3,336.00 📈 7.26%
+BNB: $891.32 📈 0.56%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:30 UTC
+BTC: $92,504.00 📈 2.56%
+ETH: $3,328.76 📈 6.99%
+BNB: $889.75 📈 0.38%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:35 UTC
+BTC: $92,378.00 📈 2.42%
+ETH: $3,328.70 📈 6.97%
+BNB: $888.61 📈 0.25%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:40 UTC
+BTC: $92,325.00 📈 2.27%
+ETH: $3,328.24 📈 7.38%
+BNB: $889.27 📈 0.44%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:45 UTC
+BTC: $92,282.00 📈 2.49%
+ETH: $3,321.60 📈 7.16%
+BNB: $888.55 📈 0.29%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:50 UTC
+BTC: $92,221.00 📈 2.37%
+ETH: $3,316.96 📈 6.94%
+BNB: $888.22 📈 0.25%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 10:55 UTC
+BTC: $92,230.00 📈 2.25%
+ETH: $3,317.81 📈 6.85%
+BNB: $888.02 📈 0.18%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:00 UTC
+BTC: $92,364.00 📈 2.35%
+ETH: $3,318.45 📈 6.82%
+BNB: $888.59 📈 0.24%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:05 UTC
+BTC: $92,326.00 📈 2.23%
+ETH: $3,316.75 📈 6.71%
+BNB: $888.61 📈 0.13%
+#Crypto #BTC #ETH #BNB
+[SUCCESS] Tweet posted.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:10 UTC
+BTC: $92,383.00 📈 2.30%
+ETH: $3,319.04 📈 6.81%
+BNB: $889.16 📈 0.20%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:15 UTC
+BTC: $92,415.00 📈 2.40%
+ETH: $3,313.05 📈 6.68%
+BNB: $888.85 📈 0.23%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:20 UTC
+BTC: $92,293.00 📈 2.26%
+ETH: $3,315.74 📈 6.76%
+BNB: $888.38 📈 0.17%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:25 UTC
+BTC: $92,333.00 📈 2.32%
+ETH: $3,315.86 📈 6.86%
+BNB: $888.20 📈 0.29%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:30 UTC
+BTC: $92,350.00 📈 2.30%
+ETH: $3,318.07 📈 6.83%
+BNB: $888.66 📈 0.36%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:35 UTC
+BTC: $92,343.00 📈 2.31%
+ETH: $3,317.48 📈 6.83%
+BNB: $888.32 📈 0.29%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:40 UTC
+BTC: $92,218.00 📈 2.17%
+ETH: $3,310.64 📈 6.61%
+BNB: $886.55 📈 0.15%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:45 UTC
+BTC: $92,039.00 📈 1.90%
+ETH: $3,307.39 📈 6.51%
+BNB: $886.12 📉 -0.05%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:50 UTC
+BTC: $91,951.00 📈 1.83%
+ETH: $3,308.34 📈 6.33%
+BNB: $885.81 📉 -0.08%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 11:55 UTC
+BTC: $92,050.00 📈 1.89%
+ETH: $3,316.40 📈 6.54%
+BNB: $886.61 📈 0.02%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:00 UTC
+BTC: $92,088.00 📈 1.87%
+ETH: $3,316.52 📈 6.38%
+BNB: $886.61 📉 -0.07%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:05 UTC
+BTC: $92,171.00 📈 1.96%
+ETH: $3,319.13 📈 6.46%
+BNB: $886.78 📉 -0.04%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:10 UTC
+BTC: $92,091.00 📈 1.89%
+ETH: $3,315.95 📈 6.35%
+BNB: $886.04 📉 -0.02%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:15 UTC
+BTC: $92,052.00 📈 1.87%
+ETH: $3,313.10 📈 6.28%
+BNB: $885.45 📉 -0.07%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:20 UTC
+BTC: $92,062.00 📈 1.89%
+ETH: $3,312.46 📈 6.22%
+BNB: $885.39 📉 -0.28%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:25 UTC
+BTC: $92,053.00 📈 1.59%
+ETH: $3,315.43 📈 5.96%
+BNB: $885.62 📉 -0.33%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:30 UTC
+BTC: $91,995.00 📈 1.63%
+ETH: $3,312.86 📈 5.89%
+BNB: $885.24 📉 -0.27%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:50 UTC
+BTC: $91,920.00 📈 1.44%
+ETH: $3,322.44 📈 6.01%
+BNB: $886.14 📉 -0.25%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 12:55 UTC
+BTC: $91,847.00 📈 1.33%
+ETH: $3,318.14 📈 5.73%
+BNB: $886.01 📉 -0.30%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:00 UTC
+BTC: $92,018.00 📈 1.62%
+ETH: $3,324.19 📈 5.94%
+BNB: $887.85 📉 -0.06%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:05 UTC
+BTC: $92,022.00 📈 1.63%
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:10 UTC
+BTC: $92,063.00 📈 1.69%
+ETH: $3,327.74 📈 6.13%
+BNB: $890.17 📈 0.29%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:15 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:20 UTC
+BTC: $92,022.00 📈 1.66%
+ETH: $3,321.16 📈 5.97%
+BNB: $889.87 📈 0.29%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:25 UTC
+BTC: $92,155.00 📈 1.66%
+ETH: $3,331.76 📈 6.41%
+BNB: $890.78 📈 0.37%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:30 UTC
+BTC: $92,176.00 📈 1.55%
+ETH: price N/A ➡️
+BNB: $891.73 📈 0.36%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:35 UTC
+BTC: $92,024.00 📈 1.38%
+ETH: $3,330.32 📈 6.18%
+BNB: $890.22 📈 0.39%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:40 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:45 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:50 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 13:55 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:00 UTC
+BTC: $92,087.00 📈 1.81%
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:05 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: $891.18 📈 0.73%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:10 UTC
+BTC: price N/A ➡️
+ETH: price N/A ➡️
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:15 UTC
+BTC: $92,012.00 📈 1.74%
+ETH: $3,324.99 📈 6.64%
+BNB: $890.20 📈 0.66%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:20 UTC
+BTC: $92,017.00 📈 1.86%
+ETH: $3,326.83 📈 6.84%
+BNB: $890.07 📈 0.71%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:25 UTC
+BTC: $91,975.00 📈 1.85%
+ETH: $3,329.75 📈 6.93%
+BNB: $890.49 📈 0.76%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:30 UTC
+BTC: $91,923.00 📈 1.89%
+ETH: $3,325.47 📈 7.02%
+BNB: $890.03 📈 0.76%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:35 UTC
+BTC: $91,931.00 📈 1.82%
+ETH: $3,329.24 📈 7.02%
+BNB: $890.72 📈 0.81%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:40 UTC
+BTC: $91,880.00 📈 1.56%
+ETH: $3,321.28 📈 6.66%
+BNB: $890.27 📈 0.61%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:45 UTC
+BTC: $91,977.00 📈 1.97%
+ETH: $3,324.76 📈 6.93%
+BNB: $890.71 📈 0.79%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+Loading environment variables...
+Tweeting:
+ Crypto prices (USD) — 2025-12-10 14:50 UTC
+BTC: $91,905.00 📈 1.92%
+ETH: $3,320.31 📈 6.79%
+BNB: $889.89 📈 0.69%
+#Crypto #BTC #ETH #BNB
+[ERROR] Rate limit exceeded.
+[ERROR] Missing Twitter credentials in environment variables.
+[ERROR] Missing Twitter credentials in environment variables.
+[ERROR] Missing Twitter credentials in environment variables.
+[ERROR] Missing Twitter credentials in environment variables.
+[2025-12-10 17:11:07] Tweeting:
+Crypto prices (USD) — 2025-12-10 15:11 UTC
+BTC: $91,985.00 📈 +1.14%
+ETH: $3,329.12 📈 +6.23%
+BNB: price N/A ➡️
+#Crypto #BTC #ETH #BNB
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory
+python: can't open file '/home/onyeka/crypto-bot/bot.py': [Errno 2] No such file or directory

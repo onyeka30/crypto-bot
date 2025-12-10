@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""
+Single-run crypto price poster for X (Twitter) — meant to be invoked by cron.
+Posts text-only tweet with arrows and percent change, keeps a small price history,
+and logs activity to bot.log.
+
+Requires environment variables (loaded by run_bot.sh):
+  CONSUMER_KEY, CONSUMER_SECRET, ACCESS_TOKEN, ACCESS_TOKEN_SECRET, FIAT (optional)
+"""
+
+import os
+import requests
+import tweepy
+from datetime import datetime
+import time
+import json
+from tweepy.errors import TooManyRequests, TweepyException
+
+# --- CONFIG ---
+CONSUMER_KEY = os.getenv("CONSUMER_KEY")
+CONSUMER_SECRET = os.getenv("CONSUMER_SECRET")
+ACCESS_TOKEN = os.getenv("ACCESS_TOKEN")
+ACCESS_TOKEN_SECRET = os.getenv("ACCESS_TOKEN_SECRET")
+FIAT = os.getenv("FIAT", "usd")
+
+LOG_FILE = "bot.log"
+HISTORY_FILE = "price_history.json"
+HISTORY_LENGTH = 10
+
+IDS = {"BTC": "bitcoin", "ETH": "ethereum", "BNB": "bnb"}
+COINGECKO_SIMPLE_ENDPOINT = "https://api.coingecko.com/api/v3/simple/price"
+
+# --- SANITY CHECK ---
+if not all([CONSUMER_KEY, CONSUMER_SECRET, ACCESS_TOKEN, ACCESS_TOKEN_SECRET]):
+    print("[ERROR] Missing Twitter credentials in environment variables.")
+    raise SystemExit(1)
+
+# --- LOGGING ---
+def log(message):
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    entry = f"[{timestamp}] {message}"
+    print(entry)
+    try:
+        with open(LOG_FILE, "a") as f:
+            f.write(entry + "\n")
+    except Exception:
+        pass
+
+# --- HISTORY ---
+def load_history():
+    if os.path.exists(HISTORY_FILE):
+        try:
+            with open(HISTORY_FILE, "r") as f:
+                return json.load(f)
+        except Exception:
+            return {sym: [] for sym in IDS.keys()}
+    else:
+        return {sym: [] for sym in IDS.keys()}
+
+def save_history(history):
+    try:
+        with open(HISTORY_FILE, "w") as f:
+            json.dump(history, f)
+    except Exception as e:
+        log(f"Warning: failed to save history: {e}")
+
+# --- FETCH PRICES ---
+def fetch_prices(vs_currency="usd"):
+    ids = ",".join(IDS.values())
+    params = {"ids": ids, "vs_currencies": vs_currency, "include_24hr_change": "true"}
+    r = requests.get(COINGECKO_SIMPLE_ENDPOINT, params=params, timeout=15)
+    r.raise_for_status()
+    data = r.json()
+    out = {}
+    for sym, id_ in IDS.items():
+        entry = data.get(id_, {})
+        price = entry.get(vs_currency)
+        change = entry.get(f"{vs_currency}_24h_change") or entry.get("usd_24h_change")
+        out[sym] = {"price": price, "change_24h": change}
+    return out
+
+# --- FORMAT TEXT ---
+def format_price_line(sym, info):
+    price = info.get("price")
+    ch = info.get("change_24h")
+
+    if price is None:
+        return f"{sym}: price N/A ➡️"
+
+    price_str = f"${price:,.2f}" if price >= 1 else f"${price:.6f}"
+
+    if ch is None:
+        arrow = "➡️"
+        ch_str = ""
+    elif ch > 0:
+        arrow = "📈"
+        ch_str = f" +{ch:.2f}%"
+    elif ch < 0:
+        arrow = "📉"
+        ch_str = f" {ch:.2f}%"
+    else:
+        arrow = "➡️"
+        ch_str = " 0.00%"
+
+    return f"{sym}: {price_str} {arrow}{ch_str}"
+
+def build_tweet(prices, fiat):
+    now = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    lines = [f"Crypto prices ({fiat.upper()}) — {now}"]
+    for sym in ["BTC","ETH","BNB"]:
+        lines.append(format_price_line(sym, prices.get(sym, {})))
+    lines.append("#Crypto #BTC #ETH #BNB")
+    return "\n".join(lines)
+
+# --- POST (text-only, works with Essential access) ---
+def post_to_x_text(text):
+    client = tweepy.Client(
+        consumer_key=CONSUMER_KEY,
+        consumer_secret=CONSUMER_SECRET,
+        access_token=ACCESS_TOKEN,
+        access_token_secret=ACCESS_TOKEN_SECRET,
+        wait_on_rate_limit=True
+    )
+
+    resp = client.create_tweet(text=text, user_auth=True)
+    return resp
+
+# --- MAIN (single run) ---
+def main():
+    try:
+        # fetch
+        prices = fetch_prices(FIAT)
+    except Exception as e:
+        log(f"[ERROR] Failed to fetch prices: {e}")
+        return 1
+
+    # update history (persist, used for local analysis)
+    history = load_history()
+    for sym in IDS.keys():
+        p = prices.get(sym, {}).get("price")
+        if p is not None:
+            history.setdefault(sym, []).append(p)
+            history[sym] = history[sym][-HISTORY_LENGTH:]
+    save_history(history)
+
+    # build & post
+    tweet = build_tweet(prices, FIAT)
+    log("Tweeting:\n" + tweet)
+
+    try:
+        post_to_x_text(tweet)
+        log("Posted successfully.")
+    except TooManyRequests:
+        log("[ERROR] Rate limit exceeded.")
+        return 2
+    except TweepyException as te:
+        log(f"[ERROR] Twitter API error: {te}")
+        return 3
+    except Exception as e:
+        log(f"[ERROR] Unexpected error posting tweet: {e}")
+        return 4
+
+    return 0
+
+if __name__ == "__main__":
+    exit(main())
+
