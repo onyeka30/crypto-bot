@@ -1,12 +1,8 @@
 #!/bin/bash
-# Navigate to the bot directory
-cd /home/onyeka/crypto-bot
+set -e
 
-# Activate virtual environment
-source venv/bin/activate
+# Activate Render’s auto-created virtual environment
+source .venv/bin/activate
 
-# Export .env variables into environment
-export $(grep -v '^#' .env | xargs)
-
-# Run bot
+# Run the bot
 python bot.py
